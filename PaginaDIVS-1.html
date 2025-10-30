@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mi Página sobre Manatíes</title>
+    <style>
+        :root{
+            --dark:#2f3a3d;
+            --muted:#e9ecef;
+            --accent:#6aa3c9;
+            --card-bg:#ffffff;
+            --shadow: 0 6px 12px rgba(0,0,0,0.12);
+        }
+        body{
+            margin:0;
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+            background:#f2f4f5;
+            color:#333;
+        }
+        header.site-header{
+            background:var(--dark);
+            color:var(--muted);
+            padding:22px 16px;
+            text-align:center;
+            box-shadow:0 2px 0 rgba(0,0,0,0.15) inset;
+        }
+        header.site-header h1{ margin:0; font-size:28px; letter-spacing:1px; }
+        nav.top-nav{
+            display:flex;
+            justify-content:center;
+            gap:8px;
+            padding:12px;
+            background:#fff;
+            border-bottom:1px solid #ddd;
+        }
+        nav.top-nav a{
+            display:inline-block;
+            padding:8px 14px;
+            background:#f4f6f7;
+            color:#333;
+            text-decoration:none;
+            border-radius:4px;
+            font-size:14px;
+            box-shadow: 0 1px 0 rgba(0,0,0,0.05);
+        }
+        nav.top-nav a.active{ background:var(--dark); color:var(--muted); font-weight:600; }
+        .container{
+            width:92%;
+            max-width:980px;
+            margin:26px auto;
+        }
+        .label{
+            font-weight:700;
+            color:#444;
+            margin-bottom:8px;
+        }
+        .layout{
+            display:flex;
+            gap:20px;
+            align-items:flex-start;
+        }
+        .main-card{
+            flex:1;
+            background:var(--card-bg);
+            padding:22px;
+            border-radius:6px;
+            box-shadow: var(--shadow);
+        }
+        .main-card h2{
+            margin:0 0 8px 0;
+            color:var(--accent);
+        }
+        .main-card p{ line-height:1.45; color:#333; }
+        .sidebar{
+            width:300px;
+            background:#eef6fb;
+            padding:18px;
+            border-radius:6px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+        }
+        .sidebar h3{ margin-top:0; color:#2b6e8f; font-size:16px; }
+        .fact-list{ margin:10px 0 0 0; padding-left:18px; }
+        .fact-list li{ margin-bottom:6px; }
+        .cta{
+            display:block;
+            margin-top:12px;
+            padding:8px 10px;
+            background:var(--accent);
+            color:#fff;
+            text-decoration:none;
+            border-radius:4px;
+            text-align:center;
+        }
+        footer.site-footer{
+            background:var(--dark);
+            color:var(--muted);
+            text-align:center;
+            padding:18px 10px;
+            margin-top:30px;
+            font-size:13px;
+        }
+        @media(max-width:800px){
+            .layout{ flex-direction:column; }
+            .sidebar{ width:100%; }
+        }
+
+        .imagen{
+            width: 200px;
+            height: 100px;
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <h1>Mi Página salvaje sobre Manatíes</h1>
+    </header>
+
+    
+    <nav class="top-nav" aria-label="Navegación principal">
+        <a href="#" class="active">Navegación</a>
+        <a href="#acerca">Acerca</a>
+        <a href="#habitat">Hábitat</a>
+        <a href="#conservacion">Conservación</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main class="container">
+        <div class="label">info</div>
+
+        <div class="layout">
+            <article class="main-card" id="acerca">
+                <h2>El manati salvaje bien bonito</h2>
+                <img class="imagen" src="https://wwflac.awsassets.panda.org/img/manati_edit_1_563112.png">
+
+                <p>
+                   literalmente es una vaquita con aletas que esta gordita
+                   su morfologia hace imposible que haga daño a otro ser vivo
+                   solamente come algas y weona todo el dia, su unico objetivo 
+                   comer algas y nadar panza arriba
+                </p>
+
+                <h3 id="habitat">Hábitat y comportamiento</h3>
+                <p>
+                    Prefieren aguas tranquilas y cálidas; migran a zonas termales cuando las temperaturas
+                    bajan. Son animales solitarios o en grupos pequeños, se comunican mediante sonidos
+                    suaves y tienen gran memoria espacial para encontrar zonas de alimento.
+                </p>
+
+                <h3 id="conservacion">Amenazas y conservación</h3>
+                <p>
+                    Las principales amenazas son colisiones con embarcaciones, pérdida de hábitat y enredos
+                    en artes de pesca. Programas de protección, conservación de praderas marinas y zonas de
+                    navegación restringida ayudan a su recuperación, pero muchas poblaciones siguen en riesgo.
+                </p>
+            </article>
+
+            <aside class="sidebar" aria-labelledby="datos-rapidos">
+                <h3 id="datos-rapidos">M    as info</h3>
+                <ul class="fact-list">
+                    <li>Nombre común: Manatí</li>
+                    <li>Tamaño: 2.5-4 m</li>
+                    <li>Peso: hasta 1,200 kg</li>
+                    <li>Dieta: herbívoro (pastos y algas)</li>
+                    <li>Distribución: aguas tropicales y subtropicales</li>
+                    <li>Estado: vulnerable en muchas regiones</li>
+                </ul>
+
+                <a class="cta" href="#conservacion">Cómo ayudar</a>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer" id="contacto">
+        2025 Práctica de DIVs. Información sobre manatíes. 
+    </footer>
+</body>
+</html>

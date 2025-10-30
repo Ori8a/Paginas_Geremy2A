@@ -1,0 +1,136 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ficha Estudiante — Thomas Bersen</title>
+  <style>
+    :root{
+      --bg:#f7f9fc;
+      --card:#ffffff;
+      --accent:#1f6feb;
+      --muted:#6b7280;
+      --radius:10px;
+      --font: "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--font);
+      background:var(--bg);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+      padding:20px;
+      color:#0f172a;
+    }
+    .card{
+      width:100%;
+      max-width:640px;
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:0 8px 24px rgba(16,24,40,0.06);
+      overflow:hidden;
+    }
+
+    table.layout{
+      width:100%;
+      border-collapse:collapse;
+      table-layout:fixed;
+    }
+    table, td { border:none; padding:0; vertical-align:top; }
+
+    td.left{
+      width:200px;
+      padding:20px;
+      background:linear-gradient(180deg,rgba(31,111,235,0.06),transparent);
+      text-align:center;
+    }
+    .avatar{
+      width:96px;
+      height:96px;
+      border-radius:12px;
+      margin:0 auto 12px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:linear-gradient(135deg,#dbeeff,#eef7ff);
+      color:var(--accent);
+      font-weight:700;
+      font-size:26px;
+      box-shadow:0 6px 16px rgba(31,111,235,0.06);
+    }
+    .small{font-size:13px;color:var(--muted);margin-top:8px}
+
+    td.right{
+      padding:18px 20px;
+    }
+    h1{margin:0;font-size:18px}
+    .role{color:var(--muted);font-size:13px;margin-top:6px}
+
+    .section{margin-top:14px}
+    .section h4{margin:0 0 8px 0;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+    .bio{font-size:14px;color:#25303b;line-height:1.4;margin:6px 0 0}
+
+    .info-table{width:100%;margin-top:8px;border-collapse:collapse}
+    .info-table td{padding:6px 0;font-size:14px}
+    .label{width:110px;color:var(--muted);font-size:13px}
+
+    .tags{margin-top:8px;display:flex;gap:8px;flex-wrap:wrap}
+    .tag{background:#f1f8ff;color:var(--accent);padding:6px 8px;border-radius:999px;font-size:13px}
+
+    footer{margin-top:12px;text-align:right;color:var(--muted);font-size:12px}
+
+    @media (max-width:560px){
+      table.layout{display:block}
+      td.left, td.right{display:block;width:100%}
+      td.left{padding:16px}
+      td.right{padding:14px}
+    }
+  </style>
+</head>
+<body>
+  <article class="card" aria-label="Ficha estudiante Thomas Bersen">
+    <table class="layout" role="table" aria-label="Ficha">
+      <tr>
+        <td class="left" role="cell">
+          <div class="avatar" aria-hidden="true">TB</div>
+          <div style="font-weight:600">Thomas Bersen</div>
+          <div class="small">Estudiante — Ingeniero en iguanas</div>
+          <div class="small" style="margin-top:10px">Universidad Tamarindo del sur</div>
+        </td>
+
+        <td class="right" role="cell">
+          <h1>Thomas Bersen</h1>
+          <div class="role">Estudiante de 3er año · Apasionado por las iguanas</div>
+
+          <p class="bio">Busco prácticas y proyectos para aprender y aportar al mundo de las iguanas</p>
+
+          <div class="section" aria-labelledby="contact">
+            <h4 id="contact">Contacto</h4>
+            <table class="info-table" role="presentation">
+              <tr><td class="label">Email</td><td>thomas.berse AguuasDeLimon@gmail.com</td></tr>
+              <tr><td class="label">Tel</td><td>+34 612 345 678</td></tr>
+              <tr><td class="label">Ubicación</td><td>Barcelona, España</td></tr>
+            </table>
+          </div>
+
+          <div class="section" aria-labelledby="skills">
+            <h4 id="skills">Habilidades</h4>
+            <div class="tags" role="list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">Cuidado de iguanas</span>
+              <span class="tag">acariciar iguanas</span>
+            </div>
+          </div>
+
+          <footer>Actualizado: Oct 2025</footer>
+        </td>
+      </tr>
+    </table>
+  </article>
+</body>
+</html>
